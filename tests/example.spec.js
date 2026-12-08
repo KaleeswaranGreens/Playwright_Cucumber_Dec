@@ -15,5 +15,5 @@ test("LoginPageTestFun", async ({}) => {
   const searchPage = new SearchPage(base.browser, base.context, base.page)
   await searchPage.searchHotelPage()
   await searchPage.searchHotelField("Sydney" , "2 - Two" , "08/10/2026" , "09/10/2026" , "2 - Two")
-  await base.wait(6000)
+  await base.wait(8000)
 });

@@ -31,5 +31,5 @@ test('asserturlTitle' ,async({page})=>{
 
     //assert for title 
     await expect(page).toHaveTitle("Thoraipakkam  Branch")
-    console.log("==Title Verified==")
+    console.log("==Title==")
 })
